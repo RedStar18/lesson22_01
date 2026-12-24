@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="lesson22_01/lesson22_01.vcxproj" />
+  <Project Path="StaticLib/StaticLib.vcxproj" />
+</Solution>
